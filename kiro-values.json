@@ -4,7 +4,7 @@
  "host": "jeonse-renew.enjoy-onepage.com",
  "watch": true,
  "status": "ok",
- "checked": "2026-11-01",
+ "checked": "2026-11-28",
  "soft_days": 45,
  "hard_days": 90,
  "grace_days": 31,
@@ -57,7 +57,7 @@
  },
  "values": {
   "base_rate": {
-   "v": 3.0,
+   "v": 3.25,
    "label": "한국은행 기준금리",
    "unit": "%",
    "src": "bok",
@@ -68,7 +68,7 @@
    "show": "pct2"
   },
   "base_rate_since": {
-   "v": "2026-08-27",
+   "v": "2026-11-26",
    "label": "기준금리 변경일",
    "src": "bok",
    "pick": "date",
