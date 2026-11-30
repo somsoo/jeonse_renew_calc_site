@@ -150,7 +150,7 @@
   .ad-bottom ins { min-height: 280px !important; }
 </style>
 <!-- KIRO:VALUES START -->
-<script type="application/json" id="kiro-values">{"app":"jeonse_renew_calc_site","checked":"2026-11-28","soft_days":45,"hard_days":90,"grace_days":31,"status":"ok","values":{"base_rate":3.25,"base_rate_since":"2026-11-26","conv_add":2.0,"conv_cap":10.0,"renew_cap":5.0}}</script>
+<script type="application/json" id="kiro-values">{"app":"jeonse_renew_calc_site","checked":"2026-12-01","soft_days":45,"hard_days":90,"grace_days":31,"status":"ok","values":{"base_rate":3.25,"base_rate_since":"2026-11-26","conv_add":2.0,"conv_cap":10.0,"renew_cap":5.0}}</script>
 <script>/* Kiro value guard v1 (2026-11-01). Values come from #kiro-values, written by the home server's value watcher.
    window.KIRO_V = values in force today (a scheduled "next" set applies from its date).
    Elements carrying data-v (value or =expression) and data-f (format) are re-rendered from those values;
@@ -406,7 +406,7 @@
 <span class="text-xs font-bold text-teal-600" id="convRateText">5.25%</span>
 </div>
 <input class="w-full accent-teal-600" id="convRate" max="10.0" min="1.0" step="0.05" type="range" value="5.25"/>
-<div class="text-[10px] text-slate-400 mt-0.5">* 한국은행 기준금리 연 <span data-v="base_rate" data-f="pct2">3.25%</span>(<span data-v="base_rate_since" data-f="date">2026년 11월 26일</span> 변경) + 연 <span data-v="conv_add" data-f="pctx">2.0%</span>p = <span data-v="=min(base_rate+conv_add,conv_cap)" data-f="pct2">5.25%</span> (법정 상한, <span data-v="_checked" data-f="date">2026년 11월 28일</span> 확인)</div>
+<div class="text-[10px] text-slate-400 mt-0.5">* 한국은행 기준금리 연 <span data-v="base_rate" data-f="pct2">3.25%</span>(<span data-v="base_rate_since" data-f="date">2026년 11월 26일</span> 변경) + 연 <span data-v="conv_add" data-f="pctx">2.0%</span>p = <span data-v="=min(base_rate+conv_add,conv_cap)" data-f="pct2">5.25%</span> (법정 상한, <span data-v="_checked" data-f="date">2026년 12월 1일</span> 확인)</div>
 </div>
 </div>
 <!-- 계약 만료일 (D-Day 계산) -->
